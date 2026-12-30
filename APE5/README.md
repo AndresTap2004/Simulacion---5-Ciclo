@@ -94,7 +94,6 @@ Ambos programas permiten cambiar el valor inicial de la secuencia. Para comparar
 ```powershell
 python .\python\main.py --seed 7
 Push-Location .\java
-//java Main 7
 java Main.java 7
 Pop-Location
 ```
