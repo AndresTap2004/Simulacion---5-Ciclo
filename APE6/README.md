@@ -93,7 +93,7 @@ Se puede cambiar la semilla inicial utilizando un argumento opcional. Para compa
 ```powershell
 python .\python\main.py --seed 7
 Push-Location .\java
-java Main 7
+java Main.java 7
 Pop-Location
 ```
 
